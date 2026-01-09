@@ -1,0 +1,7 @@
+//Register -> form username, password, register button
+
+//Login ->form username, password, login button ->
+
+ye, profile component; no, login 
+
+//profile ->
